@@ -258,6 +258,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 
 - [Typist](https://iamtypist.dev) - Fast audio transcription service powered by Whisper models hosted on Groq.
 - [Echo99](https://www.echo99.app/) - A private macOS call recorder with on-device transcription and speaker labeling.
+- [PodLocal](https://podlocal.madvincent.app/) - Local-first podcast client, speaker-diarized transcriber (~75x RT on Apple Silicon MLX, cross-platform faster-whisper), and bilingual AI note-taking studio with Markdown/Obsidian/Notion export. [#opensource](https://github.com/JinghaoZhao/podlocal)
 
 ### Music
 - [Boomy](https://boomy.com/) - Create original songs in seconds.
